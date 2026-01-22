@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SHINING STAR PRE PRIMARY SCHOOL</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h1>SHINING STAR PRE PRIMARY SCHOOL</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-text">
+            <h2>Welcome to Our School</h2>
+            <p>Learning, Fun & Creativity</p>
+            <p>At our school, learning begins with love, laughter, and creativity.
+                 We provide a joyful and safe environment where children explore, learn,
+                  and grow through fun activities and meaningful experiences.</p>
+        </div>
+
+        <div class="hero-image">
+        <div class="slider">
+            <img src="images/schoolbaby.jpeg" class="slide active" alt="Pre Primary Child">
+            <img src="images/child2.jpeg"class="slide" alt="Pre Primary Child">
+            <img src="images/child3.jpeg" class="slide"alt="Pre Primary Child">
+        </div>
+    </div>
+</section>
+</section>  <!-- hero ends here -->
+
+<!-- WHY CHOOSE US START -->
+<section class="why-choose-us">
+  <h2>Why Choose Us</h2>
+
+  <div class="why-container">
+    <div class="why-box">
+      <span>🏫</span>
+      <h4>Safe & Caring Environment</h4>
+      <p>A secure and friendly space for children.</p>
+    </div>
+
+    <div class="why-box">
+      <span>👩‍🏫</span>
+      <h4>Qualified Teachers</h4>
+      <p>Experienced and loving teachers.</p>
+    </div>
+
+    <div class="why-box">
+      <span>🎨</span>
+      <h4>Activity-Based Learning</h4>
+      <p>Learning through play and creativity.</p>
+    </div>
+
+    <div class="why-box">
+      <span>👶</span>
+      <h4>Small Class Size</h4>
+      <p>Personal attention for every child.</p>
+    </div>
+  </div>
+</section>
+<!-- WHY CHOOSE US END -->
+
+<section class="programs">
+  <h2>Our Programs</h2>
+
+  <div class="program-list">
+
+    <div class="program-card">
+      <img src="images/crech.jpeg" alt="Creche Facility">
+      <h3>Creche Facility</h3>
+      <p>A safe and nurturing space where infants receive loving care,
+         comfort, and early sensory activities.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="images/playway.jpeg" alt="Play Way">
+      <h3>Play Way</h3>
+      <p>Learning through play, stories, music, and activities that make education joyful, stress-free, and effective for young children.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="images/nur.jpeg" alt="Pre Nursery">
+      <h3>Pre-Nursery</h3>
+      <p>Gentle learning through play, music, and activities that help children develop basic skills.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="images/nur.jpeg" alt="Nursery">
+      <h3>Nursery</h3>
+      <p>Structured fun learning that builds communication, creativity, and social skills.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="images/kg.jpeg" alt="Kindergarten">
+      <h3>KG</h3>
+      <p>Preparing children for school with early reading, writing, numbers, and confidence building.</p>
+    </div>
+
+  </div>
+</section>
+<section class="admission-cta">
+  <h2>Admissions Open</h2>
+  <p>
+    Give your child a joyful and strong start to learning.
+    Admissions are now open for the new academic session.
+  </p>
+
+  <div class="cta-buttons">
+    <a href="tel:+917018170601" class="btn primary">📞 Call for Admission</a>
+    <a href="#contact" class="btn secondary">📍 Visit Our School</a>
+  </div>
+</section>
+
+<footer>
+   <section class="contact-info" id="contact">
+  <h2>Contact Us</h2>
+
+  <div class="contact-box">
+
+    <div class="contact-item">
+  <strong>🏫School Name</strong>
+  <p>Shining Star Pre Primary School</p>
+</div>
+
+<div class="contact-item">
+ 
+  <strong>📍Address</strong>
+  <p>
+    Near Ambuja Chowk,<br>
+    UCO Bank 1st Floor,<br>
+    Darlaghat, Solan<br>
+    HP 171102
+  </p>
+</div>
+
+<div class="contact-item">
+  <h4>📞Phone</h4>
+  <a href="tel:+917018170601 " class="contact-link">
+    +91 7018170601
+    </a>
+    <a href="tel:+919805562694 " class="contact-link">
+      +91 9805562694
+  </a><br>
+  <a href="https://wa.me/919805562694?text=Hello%20I%20want%20to%20know%20about%20school%20admission">Chat on WhatsApp</a><br><br>
+
+
+</div>
+
+  </div>
+</section>
+    © 2026 Shining Star Pre Primary School
+    All Rights Reserved
+
+
+</footer>
+<!-- Social Media Floating Buttons -->
+
+<div class="floating-social">
+  <a href="https://www.instagram.com/shiningstarplayschooldarlaghat/" target="_blank" class="social-icon instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+
+  <a href="https://wa.me/917018170601" target="_blank" class="social-icon whatsapp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+<script>
+  let slides = document.querySelectorAll(".slide");
+  let index = 0;
+
+  setInterval(() => {
+    slides[index].classList.remove("active");
+    index = (index + 1) % slides.length;
+    slides[index].classList.add("active");
+  }, 3000);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="gallery-nav">
+  <a href="index.html">← Back to Home</a>
+</nav>
+
+<h2>Photo Gallery</h2>
+
+<div class="gallery">
+    <div class="gallery-item">
+    <img src="images/gallery/img1.jpeg" onclick="openPopup(this)">
+    </div>
+   
+    
+    <div class="gallery-item">
+     <img src="images/gallery/img3.jpeg" onclick="openPopup(this)">
+  </div>
+  <div class="gallery-item">
+     <img src="images/gallery/img4.jpeg" onclick="openPopup(this)">
+     </div>
+     <div class="gallery-item">  
+     <img src="images/gallery/img5.jpeg" onclick="openPopup(this)">
+     </div>
+     <div class="gallery-item"> 
+     <img src="images/gallery/img7.jpeg" onclick="openPopup(this)">
+     </div>   
+
+     <div class="gallery-item"> 
+        <img src="images/gallery/act1.jpeg" onclick="openPopup(this)">
+        </div>
+        <div class="gallery-item"> 
+        <img src="images/gallery/act2.jpeg" onclick="openPopup(this)">
+        </div>
+        <div class="gallery-item">
+            <img src="images/gallery/act3.jpeg" onclick="openPopup(this)"> 
+
+        </div>
+        <div class="gallery-item"> 
+            <img src="images/gallery/act4.jpeg" onclick="openPopup(this)">
+
+        </div>
+        <div class="gallery-item"> 
+            <img src="images/gallery/act5.jpeg" onclick="openPopup(this)">
+
+        </div>
+        <div class="gallery-item"> 
+        <img src="images/gallery/act6.jpeg" onclick="openPopup(this)">
+        </div>
+        <div class="gallery-item"> 
+            <img src="images/gallery/act7.jpeg" onclick="openPopup(this)">
+
+        </div>
+        <div class="gallery-item"> 
+            <img src="images/gallery/act8.jpeg" onclick="openPopup(this)">
+
+        </div>
+        <div class="gallery-item"> 
+            <img src="images/gallery/act9.jpeg" onclick="openPopup(this)">
+
+        </div>
+        <div class="gallery-item"> 
+            <img src="images/gallery/act10.jpeg" onclick="openPopup(this)">
+
+        </div>
+        <div class="gallery-item"> 
+            <img src="images/gallery/act11.jpeg" onclick="openPopup(this)">
+
+        </div>
+        
+</div>
+
+
+<!-- POPUP -->
+<div id="popup" onclick="closePopup()">
+  <span class="close">&times;</span>
+  <span class="nav prev" onclick="event.stopPropagation(); changeImage(-1)">&#10094;</span>
+  <img id="popup-img">
+  <span class="nav next" onclick="event.stopPropagation(); changeImage(1)">&#10095;</span>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
